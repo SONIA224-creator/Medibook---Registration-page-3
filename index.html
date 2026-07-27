@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MediBook — Create your account</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+  <div class="left">
+    <div class="brand">
+      <div class="brand-mark">MB</div>
+      <div class="brand-name">MediBook</div>
+    </div>
+    <div class="left-copy">
+      <h1>Two minutes to<br>your first<br>appointment.</h1>
+      <p>Register as a patient to start booking, or as a <br>doctor to join the network once your <br>hospital admin approves your account.</p>
+    </div>
+  </div>
+
+  <div class="right">
+    <h2>Create your account</h2>
+    <p class="subtitle">Join MediBook as a patient or as a doctor.</p>
+
+    <div class="tabs">
+      <button type="button" class="tab" id="tab-patient">Patient</button>
+      <button type="button" class="tab active" id="tab-doctor">Doctor</button>
+      <div class="tab-next" id="next-btn">Next</div>
+    </div>
+
+    <div class="banner" id="doctor-banner">For doctors use only</div>
+
+    <form id="signup-form">
+      <div class="field">
+        <label for="full-name">Full name</label>
+        <input type="text" id="full-name" placeholder="Dr. Nkeme' Fotso">
+      </div>
+      <div class="field">
+        <label for="work-email">Work email</label>
+        <input type="email" id="work-email" placeholder="doctor@hospital.com">
+      </div>
+      <div class="field">
+        <label for="phone">Phone number</label>
+        <input type="tel" id="phone" placeholder="+237 6xx xxx xxx">
+      </div>
+    </form>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
